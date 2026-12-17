@@ -1,0 +1,26 @@
+ECLAPEN TERMS OF USE (beta)
+Copyright 2026 Bhavani Kola. All rights reserved.
+
+You may
+  Download and use this beta of EclaPen free of charge, including for
+  teaching, recording videos and presenting.
+  Keep, share and sell the lessons, pictures and videos you make with it.
+  Share the official download page: https://bhavanikola.com
+
+You may not, without written permission
+  Copy, change, take apart or reuse EclaPen's code, except where the law
+  allows it.
+  Sell or rent EclaPen, or share changed copies of it.
+  Present EclaPen as your own work.
+
+Good to know
+  This is beta software, provided as is, without warranty of any kind. To the
+  extent the law allows, the author is not responsible for lost work or other
+  damages from using it. Save your work often.
+  Features and price may change in future versions.
+  EclaPen does not collect or send your writing or pictures. They stay on
+  your computer unless you share them.
+  EclaPen includes open source parts, listed in the LICENSE files in this
+  folder. Those parts keep their own licenses.
+
+Questions: https://bhavanikola.com/contact.php
