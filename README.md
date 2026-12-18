@@ -6,6 +6,12 @@ It is made for presenters, trainers, teachers, and anyone who explains things on
 
 ![Handwritten notes, a circle, and yellow highlights drawn on top of a presentation slide](write-on-slides.png)
 
+## Watch EclaPen in action
+
+| For educators | For business and teams |
+|:---:|:---:|
+| [![Watch the EclaPen demo for educators](https://img.youtube.com/vi/ujcXlHVm2lI/hqdefault.jpg)](https://www.youtube.com/watch?v=ujcXlHVm2lI) | [![Watch the EclaPen demo for business](https://img.youtube.com/vi/B4huvhbEi6k/hqdefault.jpg)](https://www.youtube.com/watch?v=B4huvhbEi6k) |
+
 ## Download
 
 1. Open the [latest release](../../releases/latest).
